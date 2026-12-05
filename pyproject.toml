@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mail-guard"
+version = "1.0.0"
+description = "Read-only email authentication check: SPF (with the 10-lookup limit), DMARC, DKIM key strength, MX hosts, MTA-STS and TLS-RPT. No dependencies, sends no mail."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jeesan Tolentinu" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["email", "spf", "dkim", "dmarc", "mta-sts", "sysadmin", "deliverability"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://github.com/JEESAN2225/mail-guard"
+Issues = "https://github.com/JEESAN2225/mail-guard/issues"
+
+[project.scripts]
+mail-guard = "mailguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
